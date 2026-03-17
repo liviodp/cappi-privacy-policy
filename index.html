@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAPPI — Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ── Reset ────────────────────────────────────────── */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ── Tokens ───────────────────────────────────────── */
+        :root {
+            --bg: #FFFFFF;
+            --bg-subtle: #F8F8FA;
+            --bg-card: #F2F2F5;
+            --text: #1A1A1E;
+            --text-2: #70707A;
+            --text-3: #A0A0AB;
+            --accent: #BC9EDE;
+            --green: #30D158;
+            --border: rgba(0, 0, 0, .06);
+            --border-2: rgba(0, 0, 0, .04);
+            --max-w: 680px;
+            --radius-sm: 10px;
+            --radius: 14px;
+            --radius-lg: 20px;
+
+            color-scheme: light dark;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1E1F26;
+                --bg-subtle: #252630;
+                --bg-card: #2A2B35;
+                --text: #EDEDF0;
+                --text-2: #8E8E99;
+                --text-3: #5A5A66;
+                --accent: #BC9EDE;
+                --green: #30D158;
+                --border: rgba(255, 255, 255, .06);
+                --border-2: rgba(255, 255, 255, .04);
+            }
+        }
+
+        /* ── Base ─────────────────────────────────────────── */
+        html {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+            font-size: 15.5px;
+            line-height: 1.65;
+            color: var(--text);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            -webkit-text-size-adjust: 100%;
+            text-rendering: optimizeLegibility;
+            font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+        }
+
+        body {
+            padding: 0 24px;
+        }
+
+        ::selection {
+            background: rgba(10, 132, 255, .2);
+        }
+
+        /* ── Layout ───────────────────────────────────────── */
+        .container {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            padding: 64px 0 96px;
+        }
+
+        /* ── Header ───────────────────────────────────────── */
+        .header {
+            text-align: center;
+            margin-bottom: 56px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header .badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.8px;
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
+
+        .header .effective-date {
+            font-size: 13.5px;
+            color: var(--text-3);
+            font-weight: 400;
+        }
+
+        /* ── Summary ──────────────────────────────────────── */
+        .summary {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 28px 32px;
+            margin-bottom: 56px;
+            border: 1px solid var(--border-2);
+        }
+
+        .summary .summary-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--text-3);
+            margin-bottom: 16px;
+        }
+
+        .summary ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .summary li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 10px;
+            font-size: 14.5px;
+            font-weight: 450;
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        .summary li:last-child {
+            margin-bottom: 0;
+        }
+
+        .summary li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 16px;
+            height: 16px;
+            background: var(--green);
+            border-radius: 50%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='white'%3E%3Cpath d='M6.78 11.345a.75.75 0 0 1-1.06 0L3.22 8.845a.75.75 0 1 1 1.06-1.06l1.97 1.97 4.47-4.47a.75.75 0 1 1 1.06 1.06l-5 5Z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 14px;
+        }
+
+        /* ── Sections ─────────────────────────────────────── */
+        section {
+            margin-bottom: 48px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            font-weight: 650;
+            letter-spacing: -0.3px;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        section h3 {
+            font-size: 14.5px;
+            font-weight: 600;
+            margin: 24px 0 8px;
+            color: var(--text);
+            letter-spacing: -0.1px;
+        }
+
+        p {
+            color: var(--text-2);
+            margin-bottom: 14px;
+            font-weight: 400;
+        }
+
+        li {
+            color: var(--text-2);
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+
+        strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        ul,
+        ol {
+            padding-left: 20px;
+        }
+
+        ul li {
+            list-style: none;
+            position: relative;
+            padding-left: 14px;
+        }
+
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--text-3);
+        }
+
+        /* ── Callout Box ──────────────────────────────────── */
+        .callout {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 18px 22px;
+            margin: 20px 0;
+            border: 1px solid var(--border-2);
+        }
+
+        .callout p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .callout p+p {
+            margin-top: 6px;
+        }
+
+        /* ── Table ────────────────────────────────────────── */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 13.5px;
+        }
+
+        .data-table th,
+        .data-table td {
+            text-align: left;
+            padding: 11px 14px;
+        }
+
+        .data-table th {
+            font-weight: 500;
+            color: var(--text-3);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .data-table td {
+            color: var(--text-2);
+            border-bottom: 1px solid var(--border-2);
+        }
+
+        .data-table td:first-child {
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tbody tr {
+            transition: background .15s ease;
+        }
+
+        .data-table tbody tr:hover {
+            background: var(--bg-subtle);
+        }
+
+        /* ── Divider ──────────────────────────────────────── */
+        .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 48px 0;
+        }
+
+        /* ── Footer ───────────────────────────────────────── */
+        .footer {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+            color: var(--text-3);
+            font-size: 12.5px;
+        }
+
+        .footer a {
+            color: var(--text-3);
+            text-decoration: none;
+            transition: color .15s ease;
+        }
+
+        .footer a:hover {
+            color: var(--accent);
+        }
+
+        /* ── Links ────────────────────────────────────────── */
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: opacity .15s ease;
+        }
+
+        a:hover {
+            opacity: .8;
+        }
+
+        /* ── Responsive ───────────────────────────────────── */
+        @media (max-width: 600px) {
+            body {
+                padding: 0 18px;
+            }
+
+            .container {
+                padding: 40px 0 64px;
+            }
+
+            .header {
+                margin-bottom: 40px;
+                padding-bottom: 32px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            section h2 {
+                font-size: 18px;
+            }
+
+            .summary {
+                padding: 22px 24px;
+                margin-bottom: 40px;
+            }
+
+            section {
+                margin-bottom: 36px;
+            }
+
+            .divider {
+                margin: 36px 0;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 10px 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <p class="badge">CAPPI</p>
+            <h1>Privacy Policy</h1>
+            <p class="effective-date">Effective March 19, 2026</p>
+        </div>
+
+        <!-- At a Glance -->
+        <div class="summary">
+            <p class="summary-label">At a Glance</p>
+            <ul>
+                <li>All your data stays on your device.</li>
+                <li>No account required.</li>
+                <li>No health data is shared with third parties.</li>
+                <li>Anonymous analytics are optional and can be disabled at any time.</li>
+                <li>No ads. No ad tracking. Ever.</li>
+            </ul>
+        </div>
+
+        <!-- 1. Introduction -->
+        <section>
+            <h2>1. Introduction</h2>
+            <p>CAPPI is an iOS application designed to help you confirm medication and supplement intake — so you never
+                have to wonder whether you've taken your treatment.</p>
+            <p>This Privacy Policy describes how we collect, use, and protect your information when you use the CAPPI
+                application (the "App"). We are committed to safeguarding your privacy and handling your data with full
+                transparency.</p>
+            <p>By using CAPPI, you agree to the practices described in this policy.</p>
+        </section>
+
+        <!-- 2. Data Controller -->
+        <section>
+            <h2>2. Data Controller</h2>
+            <p>CAPPI is developed and maintained by:</p>
+            <div class="callout">
+                <p><strong>Livio Di Pietrantonio</strong></p>
+                <p>Independent Developer · <a href="mailto:livio.dp@icloud.com">livio.dp@icloud.com</a></p>
+            </div>
+        </section>
+
+        <!-- 3. Data We Collect -->
+        <section>
+            <h2>3. Data We Collect</h2>
+
+            <h3>3.1 Data Stored Locally on Your Device</h3>
+            <p>CAPPI stores the following information <strong>exclusively on your device</strong> using Apple's
+                SwiftData framework. This data is never transmitted to any external server.</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Medication or supplement name</td>
+                        <td>Identify each treatment</td>
+                    </tr>
+                    <tr>
+                        <td>Form (tablet, capsule, drops, syrup)</td>
+                        <td>Display the appropriate icon and dosage format</td>
+                    </tr>
+                    <tr>
+                        <td>Dosage (quantity, optional concentration)</td>
+                        <td>Display intake information</td>
+                    </tr>
+                    <tr>
+                        <td>Frequency and scheduled times</td>
+                        <td>Schedule reminders and generate dose cards</td>
+                    </tr>
+                    <tr>
+                        <td>Intake history (status, timestamp)</td>
+                        <td>Display your history and calculate your streak</td>
+                    </tr>
+                    <tr>
+                        <td>Preferences (color, language, analytics)</td>
+                        <td>Personalize your experience</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="callout">
+                <p><strong>CAPPI never requires you to create an account.</strong> No name, email address, phone number,
+                    or personal identifier is ever collected.</p>
+            </div>
+
+            <h3>3.2 Anonymous Analytics (Optional)</h3>
+            <p>CAPPI uses <a href="https://telemetrydeck.com" target="_blank"
+                    rel="noopener noreferrer">TelemetryDeck</a>, a privacy-first analytics service, to understand how
+                the App is used at an aggregate level. TelemetryDeck was specifically chosen for its commitment to user
+                privacy:</p>
+            <ul>
+                <li><strong>No personally identifiable information</strong> is collected.</li>
+                <li><strong>No IP addresses</strong> are stored.</li>
+                <li><strong>No advertising identifiers</strong> (IDFA) are used.</li>
+                <li><strong>No cookies</strong> are used.</li>
+                <li>All data is <strong>aggregated and anonymized</strong> before processing.</li>
+                <li>TelemetryDeck is <strong>GDPR-compliant</strong> with servers located in the <strong>European
+                        Union</strong>.</li>
+            </ul>
+
+            <p>The following anonymous events may be recorded:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Onboarding completion</td>
+                        <td>Understand the first-use experience</td>
+                    </tr>
+                    <tr>
+                        <td>Notification permission accepted / declined</td>
+                        <td>Measure reminder adoption</td>
+                    </tr>
+                    <tr>
+                        <td>Number of medications added</td>
+                        <td>Understand typical use cases</td>
+                    </tr>
+                    <tr>
+                        <td>Dose taken / skipped / missed</td>
+                        <td>Measure daily engagement</td>
+                    </tr>
+                    <tr>
+                        <td>Streak milestone reached</td>
+                        <td>Understand user retention</td>
+                    </tr>
+                    <tr>
+                        <td>History viewed</td>
+                        <td>Measure feature utility</td>
+                    </tr>
+                    <tr>
+                        <td>Settings viewed</td>
+                        <td>Understand configuration preferences</td>
+                    </tr>
+                    <tr>
+                        <td>Analytics toggled on / off</td>
+                        <td>Respect user preferences</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3.3 Data We Do Not Collect</h3>
+            <p>CAPPI does <strong>not</strong> collect any of the following:</p>
+            <ul>
+                <li>Location data (GPS)</li>
+                <li>Contacts, photos, or files</li>
+                <li>Apple HealthKit data</li>
+                <li>Advertising identifier (IDFA)</li>
+                <li>Biometric data</li>
+                <li>Browsing history</li>
+                <li>Data from other applications</li>
+                <li>Payment information</li>
+            </ul>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 4. Notifications -->
+        <section>
+            <h2>4. Notifications</h2>
+            <p>CAPPI uses iOS local notifications to remind you to take your medications:</p>
+            <ul>
+                <li>Notifications are <strong>entirely local</strong> — scheduled and triggered by iOS directly on your
+                    device.</li>
+                <li>No remote server is involved in delivering notifications.</li>
+                <li>Notification permission is requested during initial setup and can be changed at any time in iOS
+                    Settings.</li>
+                <li>A single follow-up notification is sent 30 minutes after the initial reminder if the dose has not
+                    been confirmed.</li>
+            </ul>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 5. Data Storage & Security -->
+        <section>
+            <h2>5. Data Storage & Security</h2>
+
+            <h3>5.1 Local Storage</h3>
+            <ul>
+                <li>All App data is stored <strong>locally on your device</strong> using Apple's SwiftData framework.
+                </li>
+                <li>No data is synced to any cloud server or third-party service.</li>
+                <li>Your data benefits from iOS native security protections, including full-disk encryption (Data
+                    Protection).</li>
+            </ul>
+
+            <h3>5.2 Archiving, Not Deletion</h3>
+            <p>When you remove a medication in CAPPI, it is <strong>archived</strong> rather than permanently deleted.
+                Your past intake history is preserved to maintain the integrity of your historical records. Archived
+                medications no longer appear in the active interface.</p>
+
+            <h3>5.3 Complete Deletion</h3>
+            <p>To permanently delete all your data, uninstall the App. Removing CAPPI from your device erases all
+                locally stored data.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 6. Third-Party Data Sharing -->
+        <section>
+            <h2>6. Third-Party Data Sharing</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Data Shared</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="https://telemetrydeck.com/privacy" target="_blank"
+                                rel="noopener noreferrer">TelemetryDeck</a></td>
+                        <td>Anonymous usage events only</td>
+                        <td>Aggregated usage analytics</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>CAPPI does not sell, rent, or share your personal or health data with any third party — for advertising,
+                marketing, or any other purpose.</p>
+
+            <div class="callout">
+                <p><strong>Zero advertising.</strong> CAPPI contains no ads and integrates no advertising networks. No
+                    advertising identifiers are used.</p>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 7. Your Rights & Controls -->
+        <section>
+            <h2>7. Your Rights & Controls</h2>
+
+            <h3>7.1 Anonymous Analytics</h3>
+            <p>You can disable anonymous analytics at any time:</p>
+            <p><strong>CAPPI → Settings → Privacy → Anonymous Analytics</strong></p>
+            <p>When disabled, no events are sent to TelemetryDeck.</p>
+
+            <h3>7.2 Notifications</h3>
+            <p>Manage notification permissions from:</p>
+            <p><strong>iOS Settings → Notifications → CAPPI</strong></p>
+
+            <h3>7.3 Access, Rectification & Deletion</h3>
+            <p>In accordance with the General Data Protection Regulation (GDPR) and applicable laws, you have the
+                following rights:</p>
+            <ul>
+                <li><strong>Right of access</strong> — All your data is accessible directly within the App (history,
+                    medications, settings).</li>
+                <li><strong>Right to rectification</strong> — You can modify your medications at any time from Settings.
+                </li>
+                <li><strong>Right to erasure</strong> — Uninstalling the App deletes all local data. Anonymous data
+                    previously sent to TelemetryDeck is not identifiable and cannot be individually deleted.</li>
+                <li><strong>Right to object</strong> — You can disable anonymous analytics at any time (see Section
+                    7.1).</li>
+                <li><strong>Right to data portability</strong> — Since all data is stored exclusively on your device
+                    with no associated account, no specific portability procedure is required.</li>
+            </ul>
+
+            <p>To exercise any other right, contact us at <a href="mailto:livio.dp@icloud.com">livio.dp@icloud.com</a>.
+            </p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 8. Children's Privacy -->
+        <section>
+            <h2>8. Children's Privacy</h2>
+            <p>CAPPI carries a 4+ age rating on the App Store and is suitable for all ages. The App does not knowingly collect
+                personal data from any user — all information is stored locally on the device and is never transmitted
+                to external servers.</p>
+            <p>For users under 18, we recommend that a parent or guardian supervise the use of the App and manage
+                medication entries on the child's behalf.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 9. App Store Compliance -->
+        <section>
+            <h2>9. App Store Compliance</h2>
+            <p>In accordance with Apple's privacy transparency requirements, the following summarizes our App Privacy
+                label on the App Store:</p>
+
+            <div class="callout">
+                <p><strong>Data Used to Track You:</strong> None</p>
+                <p><strong>Data Linked to You:</strong> None</p>
+                <p><strong>Data Not Linked to You:</strong> Usage Data (anonymous analytics, if enabled)</p>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 10. Disclaimer -->
+        <section>
+            <h2>10. Disclaimer</h2>
+            <p>CAPPI is a <strong>dose confirmation tool</strong>. The App:</p>
+            <ul>
+                <li>Does not constitute medical advice.</li>
+                <li>Does not replace consultation with a healthcare professional.</li>
+                <li>Does not store medical records.</li>
+                <li>Does not provide treatment recommendations.</li>
+                <li>Is not a medical device as defined by applicable regulations.</li>
+            </ul>
+            <p>Always consult your physician or pharmacist with any questions regarding your treatment.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 11. Changes -->
+        <section>
+            <h2>11. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you
+                through an App update.</p>
+            <p>The effective date at the top of this page indicates the most recent revision.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 12. Contact -->
+        <section>
+            <h2>12. Contact</h2>
+            <p>If you have questions about this Privacy Policy or how your data is handled:</p>
+            <div class="callout">
+                <p>📧 <a href="mailto:livio.dp@icloud.com">livio.dp@icloud.com</a></p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2026 CAPPI · Livio Di Pietrantonio</p>
+            <p style="margin-top: 8px;">
+                <a href="mailto:livio.dp@icloud.com">Contact</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
